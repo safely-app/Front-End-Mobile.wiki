@@ -1,1 +1,0 @@
-This category of the wiki will be used for documenting the tests
