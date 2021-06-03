@@ -13,8 +13,8 @@ If you're running a virtual device, create it from android studio and choose an 
 * ./emulator @yourvirtualdevicename -dns-server 8.8.8.8
 
 # Running React Native App
-To start the application, you have to run this command :\
+To start the application, you have to run this command :
 
-`npx react-native run-android`\
+`npx react-native run-android`
 
 It will start the metro server to debug your application from a terminal
